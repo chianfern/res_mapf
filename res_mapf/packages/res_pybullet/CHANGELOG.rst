@@ -2,9 +2,8 @@
 Changelog for package res_pybullet
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
-
+0.1.0 (2026-12-03)
+------------------
 * Add res_ros2 package (`#2 <https://github.com/ros-industrial/res_mapf/issues/2>`_)
 * Upload mapf planning library, plan server, plan execution and simulation (`#1 <https://github.com/ros-industrial/res_mapf/issues/1>`_)
 * Contributors: Chen Bainian, Tan Chian Fern
